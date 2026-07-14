@@ -1,11 +1,10 @@
 {
   "schemaVersion": 1,
   "release": "v0.5",
-  "generatedAt": "2026-07-14T03:07:38.671Z",
+  "generatedAt": "2026-07-14T03:32:56.583Z",
   "git": {
-    "commit": "1da0a0d596a3b6da3068134881ab698c0784c694",
-    "dirty": true,
-    "workingTreeDigest": "7aac275b2c6166658a17ff1c99cbe2fc6875fa4b16a299fd6f1ba6c095e51242"
+    "commit": "3d38bc4d56990274dc9853bbc2dedcb928d95f9c",
+    "dirty": false
   },
   "environment": {
     "platform": "darwin",
@@ -16,28 +15,28 @@
   },
   "observation": {
     "operations": 1000,
-    "durationMs": 4.06,
-    "throughputPerSecond": 246535.68,
+    "durationMs": 1.59,
+    "throughputPerSecond": 630451.04,
     "latencyMs": {
       "p50": 0,
       "p95": 0,
       "p99": 0.01,
-      "maximum": 2.68
+      "maximum": 0.28
     },
-    "rssGrowthBytes": 1359872
+    "rssGrowthBytes": 360448
   },
   "graph": {
     "builds": 25,
     "nodes": 49,
-    "durationMs": 3702.49,
-    "buildsPerSecond": 6.75
+    "durationMs": 3380.08,
+    "buildsPerSecond": 7.4
   },
   "build": {
-    "durationMs": 9544.23,
+    "durationMs": 6102.88,
     "fileCount": 114,
-    "totalBytes": 75955219,
-    "maximumWorkflowJavaScriptBytes": 1807305,
-    "maximumWorkflowGzipBytes": 412758
+    "totalBytes": 75964516,
+    "maximumWorkflowJavaScriptBytes": 1807804,
+    "maximumWorkflowGzipBytes": 412836
   },
   "capacityScenarios": [
     {
