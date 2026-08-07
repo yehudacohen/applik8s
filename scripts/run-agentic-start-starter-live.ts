@@ -1,7 +1,7 @@
 // typecast-file-boundary: the release runner validates generated manifests,
 // Kubernetes objects, and Playwright reports before using their fields.
 import { randomUUID } from 'node:crypto';
-import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
+import { readdir, rm } from 'node:fs/promises';
 import { join } from 'node:path';
 import { createApplicationAgenticStart } from '../packages/start-agentic/src/index.js';
 import {
@@ -21,6 +21,9 @@ import {
   discardV06Evidence,
   writeV06EvidenceReceipt,
 } from './v06-evidence';
+import {
+  writeOfficialTanStackScaffold,
+} from './generated-agentic-start-live-support';
 
 const root = process.cwd();
 const context = process.env.APPLIK8S_E2E_CONTEXT ?? 'orbstack';
@@ -68,7 +71,7 @@ await createApplicationAgenticStart({
         `Generated live Start invoked an unexpected scaffold command: ${command.executable} ${command.arguments.join(' ')}`,
       );
     }
-    await writeOfficialTanStackScaffold(target);
+    await writeOfficialTanStackScaffold(target, projectName);
   },
 });
 
@@ -326,68 +329,4 @@ try {
     }
   }
   throw error;
-}
-
-async function writeOfficialTanStackScaffold(directory: string): Promise<void> {
-  await mkdir(join(directory, 'src/routes'), { recursive: true });
-  await writeFile(
-    join(directory, 'package.json'),
-    `${JSON.stringify({
-      name: projectName,
-      type: 'module',
-      scripts: { dev: 'vite --port 3000' },
-      dependencies: {
-        '@tanstack/react-start': '1.168.28',
-        '@tanstack/react-router': '1.168.28',
-        react: '^19.1.0',
-        'react-dom': '^19.1.0',
-      },
-      devDependencies: {
-        '@vitejs/plugin-react': '^5.0.4',
-        vite: '^7.1.7',
-      },
-    }, null, 2)}\n`,
-  );
-  await writeFile(
-    join(directory, 'src/routes/index.tsx'),
-    'export const upstreamScaffold = true;\n',
-  );
-  await writeFile(
-    join(directory, 'src/routes/__root.tsx'),
-    `import { createRootRoute, Outlet } from '@tanstack/react-router';
-export const Route = createRootRoute({ component: () => <Outlet /> });
-`,
-  );
-  await writeFile(
-    join(directory, 'src/router.tsx'),
-    `import { createRouter } from '@tanstack/react-router';
-import { routeTree } from './routeTree.gen';
-export function getRouter() {
-  return createRouter({ routeTree, scrollRestoration: true });
-}
-`,
-  );
-  await writeFile(
-    join(directory, 'tsconfig.json'),
-    `${JSON.stringify({
-      compilerOptions: {
-        target: 'ES2022',
-        module: 'ESNext',
-        moduleResolution: 'Bundler',
-        jsx: 'react-jsx',
-        strict: true,
-        skipLibCheck: true,
-        noEmit: true,
-      },
-      include: [
-        'src/**/*.ts',
-        'src/**/*.tsx',
-        'vite.config.ts',
-        'drizzle.config.ts',
-      ],
-    }, null, 2)}\n`,
-  );
-  // Preserve an already generated migration history between reruns. A fresh
-  // target starts empty and drizzle-kit materializes the authoritative schema.
-  await readFile(join(directory, 'package.json'), 'utf8');
 }
