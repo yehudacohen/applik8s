@@ -6,11 +6,11 @@
     "OCI context bytes are exact generated build-input sizes, not compressed registry layer or pulled image sizes.",
     "Build durations are local wall-clock observations and exclude container build, registry push/pull, Kubernetes scheduling, and startup."
   ],
-  "generatedAt": "2026-07-22T01:41:12.050Z",
+  "generatedAt": "2026-08-10T05:57:20.940Z",
   "git": {
-    "commit": "3a33ee5651ef672dc92d3b943041131cde64aca9",
+    "commit": "d2fd5b3ab154e6b2dd855abd02d8d1fc8a9fb059",
     "dirty": true,
-    "workingTreeDigest": "1f9aff5b01669dd996b89b385f8fded4a4313dd079903c7e1b684f20285f6f65"
+    "workingTreeDigest": "sha256:0711e8c2933f70b9417ad65d29a2a861db7af0f58e244010f0d201e0421a421c"
   },
   "environment": {
     "platform": "darwin",
@@ -20,114 +20,119 @@
     "runtime": "node-v22.22.1"
   },
   "build": {
-    "webDurationMs": 3352.59,
-    "compilerDurationMs": 7901.83
+    "webDurationMs": 9144.17,
+    "compilerDurationMs": 19792.31
   },
   "graph": {
-    "nodes": 272,
-    "resourceGraphDefinitionBytes": 296938,
-    "generatedArtifacts": 401,
+    "nodes": 310,
+    "resourceGraphDefinitionBytes": 283794,
+    "generatedArtifacts": 451,
     "prerequisiteInstances": 2
   },
   "web": {
-    "browserJavaScriptGzipBytes": 124479,
-    "serverFiles": 55,
-    "serverOutputBytes": 2872126
+    "browserJavaScriptGzipBytes": 123708,
+    "serverFiles": 53,
+    "serverOutputBytes": 2679274
   },
   "containers": {
-    "count": 18,
-    "totalContextBytes": 14503517,
-    "maximumContextBytes": 3272258,
+    "count": 19,
+    "totalContextBytes": 20695284,
+    "maximumContextBytes": 4664786,
     "contexts": [
       {
         "path": "dist/examples/chirp/typekro/application-host",
-        "files": 78,
-        "bytes": 3272258
+        "files": 67,
+        "bytes": 3088103
       },
       {
-        "path": "dist/examples/chirp/typekro/migrations/chirp-chirp-migration-cd2d6313d720/container",
+        "path": "dist/examples/chirp/typekro/migrations/chirp-chirp-migration-9d67a3e06ae2/container",
         "files": 3,
-        "bytes": 27925
+        "bytes": 36151
       },
       {
         "path": "dist/examples/chirp/typekro/processors/chirp-commands/container",
         "files": 3,
-        "bytes": 1079464
+        "bytes": 1768417
       },
       {
         "path": "dist/examples/chirp/typekro/workflows/chirp-workflows/container",
         "files": 3,
-        "bytes": 3076861
+        "bytes": 4664786
       },
       {
         "path": "dist/examples/chirp/typekro/reactive/chirp-account/container",
         "files": 3,
-        "bytes": 448893
+        "bytes": 593705
       },
       {
         "path": "dist/examples/chirp/typekro/reactive/chirp-administration/container",
         "files": 3,
-        "bytes": 1491796
+        "bytes": 1737185
       },
       {
         "path": "dist/examples/chirp/typekro/reactive/chirp-follow-analytics-hourly/container",
         "files": 3,
-        "bytes": 65442
+        "bytes": 176054
       },
       {
         "path": "dist/examples/chirp/typekro/reactive/chirp-home-timeline/container",
         "files": 3,
-        "bytes": 80396
+        "bytes": 193627
+      },
+      {
+        "path": "dist/examples/chirp/typekro/reactive/chirp-persist-engagement-batch/container",
+        "files": 3,
+        "bytes": 2053116
       },
       {
         "path": "dist/examples/chirp/typekro/reactive/chirp-post-analytics-hourly/container",
         "files": 3,
-        "bytes": 65491
-      },
-      {
-        "path": "dist/examples/chirp/typekro/reactive/chirp-project-updated-post/container",
-        "files": 3,
-        "bytes": 66186
-      },
-      {
-        "path": "dist/examples/chirp/typekro/reactive/chirp-publish-created-post/container",
-        "files": 3,
-        "bytes": 65522
+        "bytes": 176099
       },
       {
         "path": "dist/examples/chirp/typekro/reactive/chirp-reaction-analytics-hourly/container",
         "files": 3,
-        "bytes": 65466
+        "bytes": 176169
       },
       {
         "path": "dist/examples/chirp/typekro/reactive/chirp-reconcile-automation-schedules/container",
         "files": 3,
-        "bytes": 1863239
-      },
-      {
-        "path": "dist/examples/chirp/typekro/reactive/chirp-retire-deleted-post/container",
-        "files": 3,
-        "bytes": 65838
+        "bytes": 2051239
       },
       {
         "path": "dist/examples/chirp/typekro/reactive/chirp-social/container",
         "files": 3,
-        "bytes": 490214
+        "bytes": 638451
       },
       {
         "path": "dist/examples/chirp/typekro/reactive/chirp-system/container",
         "files": 3,
-        "bytes": 350068
+        "bytes": 567501
       },
       {
-        "path": "dist/examples/chirp/typekro/reactive/chirp-validate-created-account/container",
+        "path": "dist/examples/chirp/typekro/reactive/chirp-validate-created-account-create/container",
         "files": 3,
-        "bytes": 65235
+        "bytes": 180548
+      },
+      {
+        "path": "dist/examples/chirp/typekro/reactive/chirp-validate-deleted-post-delete/container",
+        "files": 3,
+        "bytes": 181154
+      },
+      {
+        "path": "dist/examples/chirp/typekro/reactive/chirp-validate-published-post-create/container",
+        "files": 3,
+        "bytes": 180843
+      },
+      {
+        "path": "dist/examples/chirp/typekro/reactive/chirp-validate-updated-post-update/container",
+        "files": 3,
+        "bytes": 181499
       },
       {
         "path": "dist/examples/chirp/typekro/reactive/chirp-verify-uploaded-media/container",
         "files": 3,
-        "bytes": 1863223
+        "bytes": 2050637
       }
     ]
   }
