@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "release": "v0.9",
+  "evidenceClass": "synthetic-local",
+  "limitations": [
+    "This lane measures framework overhead and does not claim network, Kubernetes, or AWS latency.",
+    "Finite Jobs use the deterministic semantic runtime; deployed recovery is qualified separately.",
+    "Managed models and query batches use deterministic stores; PostgreSQL contention is qualified separately.",
+    "Event measurements cover catalog construction for one authority and do not claim multi-authority federation."
+  ],
+  "generatedAt": "2026-09-03T14:14:19.143Z",
+  "git": {
+    "commit": "8eddefb70ae73f5b0c038a93acfaf60a90e426a1",
+    "dirty": false
+  },
+  "environment": {
+    "platform": "darwin",
+    "architecture": "arm64",
+    "cpuModel": "Apple M5 Max",
+    "cpuCount": 18,
+    "runtime": "bun-1.3.10"
+  },
+  "jobs": {
+    "operations": 1000,
+    "durationMs": 97.84,
+    "runsPerSecond": 10220.42,
+    "latencyMs": {
+      "p50": 0.08,
+      "p95": 0.15,
+      "p99": 0.48,
+      "maximum": 3.13
+    },
+    "rssGrowthBytes": 41697280
+  },
+  "events": {
+    "operations": 100,
+    "durationMs": 967.83,
+    "catalogsPerSecond": 103.32,
+    "latencyMs": {
+      "p50": 8.82,
+      "p95": 15,
+      "p99": 24.34,
+      "maximum": 24.34
+    },
+    "rssGrowthBytes": 134938624
+  },
+  "managedModels": {
+    "operations": 1000,
+    "durationMs": 307.71,
+    "reconcilesPerSecond": 3249.8,
+    "latencyMs": {
+      "p50": 0.28,
+      "p95": 0.55,
+      "p99": 0.84,
+      "maximum": 5.71
+    },
+    "rssGrowthBytes": 95567872
+  },
+  "queryBatches": {
+    "operations": 200,
+    "durationMs": 86.44,
+    "batchesPerSecond": 2313.73,
+    "latencyMs": {
+      "p50": 0.35,
+      "p95": 0.71,
+      "p99": 3.73,
+      "maximum": 4.87
+    },
+    "rssGrowthBytes": 5013504
+  }
+}
