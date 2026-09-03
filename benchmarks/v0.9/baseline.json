@@ -8,9 +8,9 @@
     "Managed models and query batches use deterministic stores; PostgreSQL contention is qualified separately.",
     "Event measurements cover catalog construction for one authority and do not claim multi-authority federation."
   ],
-  "generatedAt": "2026-09-03T14:14:40.000Z",
+  "generatedAt": "2026-09-03T14:14:54.564Z",
   "git": {
-    "commit": "5fb786c049d85edad58963429f1a0c16fe07352d",
+    "commit": "9d08dc2398bf6b9936767af64d89336842cf7f99",
     "dirty": false
   },
   "environment": {
@@ -22,50 +22,50 @@
   },
   "jobs": {
     "operations": 1000,
-    "durationMs": 103.79,
-    "runsPerSecond": 9634.58,
+    "durationMs": 107.23,
+    "runsPerSecond": 9326.01,
     "latencyMs": {
-      "p50": 0.08,
-      "p95": 0.18,
-      "p99": 0.45,
-      "maximum": 3.18
+      "p50": 0.09,
+      "p95": 0.17,
+      "p99": 0.44,
+      "maximum": 3.82
     },
-    "rssGrowthBytes": 58114048
+    "rssGrowthBytes": 59359232
   },
   "events": {
     "operations": 100,
-    "durationMs": 1111.44,
-    "catalogsPerSecond": 89.97,
+    "durationMs": 1055.89,
+    "catalogsPerSecond": 94.71,
     "latencyMs": {
-      "p50": 10.48,
-      "p95": 20.29,
-      "p99": 25.44,
-      "maximum": 25.44
+      "p50": 10.21,
+      "p95": 15.45,
+      "p99": 24.76,
+      "maximum": 24.76
     },
-    "rssGrowthBytes": 144097280
+    "rssGrowthBytes": 148946944
   },
   "managedModels": {
     "operations": 1000,
-    "durationMs": 330.57,
-    "reconcilesPerSecond": 3025.07,
+    "durationMs": 308.99,
+    "reconcilesPerSecond": 3236.31,
     "latencyMs": {
-      "p50": 0.26,
-      "p95": 0.59,
-      "p99": 1.73,
-      "maximum": 7.52
+      "p50": 0.27,
+      "p95": 0.58,
+      "p99": 1.11,
+      "maximum": 8.34
     },
-    "rssGrowthBytes": 95174656
+    "rssGrowthBytes": 95600640
   },
   "queryBatches": {
     "operations": 200,
-    "durationMs": 88.04,
-    "batchesPerSecond": 2271.67,
+    "durationMs": 78.12,
+    "batchesPerSecond": 2560.29,
     "latencyMs": {
-      "p50": 0.36,
-      "p95": 0.66,
-      "p99": 5.06,
-      "maximum": 5.07
+      "p50": 0.34,
+      "p95": 0.64,
+      "p99": 1.3,
+      "maximum": 2.36
     },
-    "rssGrowthBytes": 7077888
+    "rssGrowthBytes": 6504448
   }
 }
